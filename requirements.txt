@@ -1,0 +1,8 @@
+pytesseract
+opencv-python
+Pillow
+numpy
+streamlit
+matplotlib
+tqdm
+pandas
